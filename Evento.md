@@ -9,12 +9,12 @@ Los eventos pasan por las siguiente etapa
 Todo los eventos tiene un documento adjunto que correponde al modelo de certificado
 
 La estructura de la tabla es 
-idevento int
-titulo varchar(200(
-fechacreacion date
-fechainicia datetime
-fechafinaliza datetime
-detalle text
-idevento_estado int
-idinstitucion int
-iddocumento int
+idevento int.
+titulo varchar(200).
+fechacreacion date.
+fechainicia datetime.
+fechafinaliza datetime.
+detalle text.
+idevento_estado int.
+idinstitucion int.
+iddocumento int.
